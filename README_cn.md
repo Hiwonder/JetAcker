@@ -1,0 +1,83 @@
+# JetAcker - Jetson Nano
+
+[English](README.md) | 中文
+
+## 产品概述
+
+JetAcker是一个完全开源、基于ROS系统的阿克曼转向机器人，专为自动驾驶研究、SLAM导航和AI应用而设计。采用阿克曼转向机构——与真实汽车相同的原理——提供真实的自动驾驶开发体验。
+
+**Jetson Nano版本**同时支持ROS1 Melodic和ROS2 Humble环境，非常适合机器人教育与开发。
+
+### 硬件亮点
+
+- **阿克曼转向机构**：真实的汽车式转向，适合自动驾驶研究
+- **激光雷达选项**：支持A1、A2、G4、S2L、LD14P雷达
+- **3D深度相机**：AstraPro/AstraProPlus用于3D视觉应用
+- **麦克风阵列**：6路麦克风阵列用于语音交互
+- **7寸触摸显示屏**：直接交互和可视化
+- **大容量电池**：11.1V 6000mAh锂电池
+
+### 软件特性
+
+- ROS1 Melodic和ROS2 Humble支持
+- SLAM建图（Gmapping、Cartographer、Hector）
+- 自主导航与路径规划
+- AI框架：YOLO、MediaPipe
+- 语音交互和自然语言处理
+
+## 官方资源
+
+### 幻尔科技官方
+
+- **官方网站**: [https://www.hiwonder.com/](https://www.hiwonder.com/)
+- **产品页面**: [https://www.hiwonder.com/products/jetacker](https://www.hiwonder.com/products/jetacker)
+- **官方文档**: [https://docs.hiwonder.com/projects/JetAcker/en/latest/](https://docs.hiwonder.com/projects/JetAcker/en/latest/)
+- **技术支持**: support@hiwonder.com
+
+## 仓库结构
+
+```
+JetAcker-JetsonNano/
+├── ROS1/                    # ROS1 Melodic 源码
+│   └── src/
+│       ├── hiwonder_app/           # 手机APP功能
+│       ├── hiwonder_driver/        # 硬件驱动
+│       ├── hiwonder_slam/          # SLAM建图
+│       ├── hiwonder_navigation/    # 导航功能
+│       ├── hiwonder_peripherals/   # 外设
+│       └── third_party/            # 第三方功能包
+├── ROS2/                    # ROS2 Humble 源码
+│   └── src/
+│       ├── app/                    # 手机APP功能
+│       ├── driver/                 # 硬件驱动
+│       ├── slam/                   # SLAM建图
+│       ├── navigation/             # 导航功能
+│       ├── peripherals/            # 外设
+│       └── example/                # 示例代码
+└── JetAcker/                # 配置文件
+```
+
+## 快速开始
+
+### 安装
+
+请参考[官方文档](https://docs.hiwonder.com/)获取详细安装说明。
+
+### 快速入门
+
+1. **连接机器人**：连接以"HW"开头的Wi-Fi热点（密码：hiwonder）
+2. **访问系统**：使用NoMachine进行图形化远程访问或SSH命令行访问
+3. **探索功能**：使用手机APP"WonderAi"或直接运行ROS节点
+
+## 社区与支持
+
+- **GitHub Issues**: 报告问题和请求功能
+- **邮件支持**: support@hiwonder.com
+
+## 许可证
+
+本项目开源，可用于教育和研究目的。
+
+---
+
+**幻尔科技** - 赋能机器人教育创新
